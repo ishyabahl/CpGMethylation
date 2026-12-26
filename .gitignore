@@ -1,0 +1,11 @@
+# raw data and bundles - get data.zip from Box
+*.txt
+*.zip
+
+# generated outputs
+predictions.csv
+
+# notebook and macOS cruft
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
